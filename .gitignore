@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Obsidian
+.obsidian/
+.trash/
+
+# 學員操作時可能產生的測試輸出
+antigravity-test/
+output/
+整理報告.md
